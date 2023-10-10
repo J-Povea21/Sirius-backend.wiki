@@ -3,5 +3,4 @@ Welcome to the Sirius-backend wiki! Here you will find all the information you n
 - [Technologies](#technologies)
 - [Installation](#installation)
 - [Server](#server)
-- [Web-socket API](#api)
 - [Arduino docs](src/hardware/arduino/README.md)
